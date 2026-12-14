@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.heic
+*.HEIC
+*.zip
+private-previews/
